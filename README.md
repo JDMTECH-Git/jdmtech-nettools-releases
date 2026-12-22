@@ -11,7 +11,10 @@ Requisitos: Windows 10 u 11 de 64 bits. No hace falta instalar nada más.
 
 ## Hace falta una licencia
 
-Al instalarlo verás el código de tu PC. Envíaselo a JDMTECH y te daremos una licencia para ese equipo.
+Al instalarlo verás el código de tu PC. Envíanoslo y te daremos una licencia para ese equipo:
+
+- Correo: [soporte@jdmtech.es](mailto:soporte@jdmtech.es)
+- Teléfono: 624 501 153
 
 ## Si Windows muestra «Windows protegió su PC»
 
